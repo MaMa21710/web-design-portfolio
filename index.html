@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hi, My name is Saimon Sherchan and I am a BIT student at MIT Nepal. I am learning web design and love coding.</p>
+            <img src="images/images.jpg" alt="My profile picture">
+            
+            <h2>My Skills</h2>
+            <dl>
+                <dt>HTML5</dt>
+                <dd>Creating web pages.</dd>
+                
+                <dt>GitHub</dt>
+                <dd>Uploading and saving code.</dd>
+            </dl>
+        </section>
+        
+        <section id="projects" class="projects-section">
+        <h2>Featured Work</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Event Logistics Layout</h3>
+                <p>Designed comprehensive floor plans and technical equipment layouts for professional ceremonies.</p>
+            </div>
+            <div class="project-card">
+                <h3>Network Infrastructure Setup</h3>
+                <p>Configured local Ubuntu servers and conceptualized robust network topologies.</p>
+            </div>
+        </div>
+    </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"></textarea>
+                
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright 2026 Saimon Sherchan</p>
+    </footer>
+
+</body>
+</html>

@@ -3,70 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
     <title>My Portfolio</title>
 </head>
 <body>
 
     <header>
-        <h1>My Portfolio</h1>
-        <nav>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+        <div class="header-container">
+            <h1>My Portfolio</h1>
+            
+            <form action="#" method="GET" role="search" class="search-form">
+                <label for="site-search">Search site:</label>
+                <input type="search" id="site-search" name="q" placeholder="Search...">
+                <button type="submit">Search</button>
+            </form>
+
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
         <section id="about">
-            <h2>About Me</h2>
-            <p>Hi, My name is Saimon Sherchan and I am a BIT student at MIT Nepal. I am learning web design and love coding.</p>
-            <img src="images/images.jpg" alt="My profile picture">
-            
-            <h2>My Skills</h2>
-            <dl>
-                <dt>HTML5</dt>
-                <dd>Creating web pages.</dd>
+            <div class="section-container">
+                <h2>About Me</h2>
+                <p>Hi, My name is Saimon Sherchan and I am a BIT student at MIT Nepal. I am learning web design and love coding.</p>
+                <img src="images/images.jpg" alt="Profile picture of Saimon Sherchan" class="profile-pic">
                 
-                <dt>GitHub</dt>
-                <dd>Uploading and saving code.</dd>
-            </dl>
+                <h2>My Skills</h2>
+                <dl class="skills-list">
+                    <dt>HTML5</dt>
+                    <dd>Creating web pages.</dd>
+                    
+                    <dt>GitHub</dt>
+                    <dd>Uploading and saving code.</dd>
+                </dl>
+            </div>
         </section>
         
         <section id="projects" class="projects-section">
-        <h2>Featured Work</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <h3>Event Logistics Layout</h3>
-                <p>Designed comprehensive floor plans and technical equipment layouts for professional ceremonies.</p>
+            <div class="section-container">
+                <h2>Featured Work</h2>
+                
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <h3>Event Logistics Layout</h3>
+                        <p>Designed comprehensive floor plans and technical equipment layouts for professional ceremonies.</p>
+                    </article>
+                    
+                    <article class="project-card">
+                        <h3>Network Infrastructure Setup</h3>
+                        <p>Configured local Ubuntu servers and conceptualized robust network topologies.</p>
+                    </article>
+                </div>
             </div>
-            <div class="project-card">
-                <h3>Network Infrastructure Setup</h3>
-                <p>Configured local Ubuntu servers and conceptualized robust network topologies.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
         <section id="contact">
-            <h2>Contact Me</h2>
-            <form action="#" method="POST">
-                <label for="name">Name:</label>
-                <input type="text" id="name" name="name">
-                
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
-                
-                <label for="message">Message:</label>
-                <textarea id="message" name="message"></textarea>
-                
-                <button type="submit">Submit</button>
-            </form>
+            <div class="contact">
+                <h2>Contact Me</h2>
+                <form action="#" method="POST" class="contact-form">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+                    
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
         </section>
     </main>
+<div class="social-links">
+    <a href="https://github.com/MaMa21710" target="_blank">
+        <img src="images/github.png" alt="GitHub Logo">
+    </a>
+    <a href="mailto:saimon.114405@mitnepal.edu.np">
+        <img src="images/gmail.jpg" alt="Gmail Logo">
+    </a>
+    <a href="https://linkedin.com/in/yourprofile" target="_blank">
+        <img src="images/linkedin.avif" alt="LinkedIn Logo">
+    </a>
+    <a href="https://instagram.com/yourprofile" target="_blank">
+        <img src="images/instagram.jpg" alt="Instagram Logo">
+    </a>
+</div>
 
     <footer>
-        <p>Copyright 2026 Saimon Sherchan</p>
+        <div class="footer-container">
+            <p>Copyright 2026 Saimon Sherchan</p>
+        </div>
     </footer>
 
 </body>
